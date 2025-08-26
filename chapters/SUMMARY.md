@@ -1,0 +1,10 @@
+# 目录（可选）
+- [首页](README.md)
+- [第1章 服务器管理与BMC基础](01-bmc-intro.md)
+- [第2章 OpenBMC概述](02-openbmc-overview.md)
+- [第3章 开发环境搭建](03-dev-env.md)
+- [第4章 IPMI与Redfish接口](04-ipmi-redfish.md)
+- [第5章 传感器与日志管理](05-sensors-logs.md)
+- [第6章 iKVM与虚拟媒体](06-ikvm-vm.md)
+- [第7章 实战案例](07-case-study.md)
+- [附录](08-appendix.md)
